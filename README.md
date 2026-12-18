@@ -22,9 +22,9 @@ I also compose, arrange, and mix music. One question I keep coming back to is ho
 ## 🔭 Selected work
 
 - **[字生 (Zìshēng) · character diffusion](https://github.com/Rainnnee/zisheng)**: Trained a small conditional PyTorch model for Chinese glyph images. The public pilot lets you follow actual denoising states from noise to a glyph, one sample at a time.
-- **[Sleep diaries · NSDC UCLA](https://rainnnee.github.io/rainpiao/projects/nsdc-sleep.html)**: Led our four-person team to first place. On 262 matched future nights, a person’s past ratings reduced forecast error by about 31% versus the pooled average; adding daily habits and timing had a much smaller, uncertain benefit.
+- **[Sleep diaries · NSDC UCLA](https://rainnnee.github.io/rainpiao/projects/nsdc-sleep.html)**: Led our four-person team to first place. Across 262 matched future nights, using past ratings from the same reconstructed diary reduced mean absolute error by about 31% versus the pooled historical average. Adding daily habits and timing made a much smaller, uncertain difference.
 - **[CLIP region detection · BruinML](https://rainnnee.github.io/rainpiao/projects/bruinml.html)**: Ran Monte Carlo experiments across 225 settings to test when frozen CLIP patch scores can reveal small unfamiliar regions and how different aggregation rules affect detection.
-- **PDF-to-MIDI · music notation**: Built an offline prototype for recognizing printed notes and exporting MIDI. I evaluate pitch, placement, and duration separately so a plausible-sounding export doesn’t hide notation errors.
+- **PDF-to-MIDI · music notation**: Built a local prototype for recognizing printed notes and exporting MIDI. I evaluate pitch, placement, and duration separately so a plausible-sounding export doesn’t hide notation errors.
 - **[Poker decision modeling · ACM AI](https://rainnnee.github.io/rainpiao/projects/acm-ai-poker.html)**: Worked with teammates on a PyTorch model that scores a changing set of legal actions in one pass. We evaluated it on grouped scenarios and compared it with a linear baseline.
 
 I’m also working with BruinML on [how many robot rollouts it takes to reliably rank demonstrations](https://rainnnee.github.io/rainpiao/projects/rollouts-to-rank.html). I’m open to collaborating on ML experiments, statistical computing, and open-source tools.
