@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="46" viewBox="0 0 640 46">
+  <!-- A decorative signal resolving into sheet music. The line is present with motion off. -->
+  <style>
+    .echo { opacity: .28; }
+    @media (prefers-reduced-motion: no-preference) {
+      .echo { animation: signal-echo 1.4s ease-out 1; }
+      @keyframes signal-echo { from { opacity: 0; stroke-dashoffset: 1; } to { opacity: .28; stroke-dashoffset: 0; } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="signal" x1="0%" x2="100%" y1="0%" y2="0%">
+      <stop stop-color="#43cfec"/><stop offset=".62" stop-color="#70b9ff"/><stop offset="1" stop-color="#b9a8fa"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 23h97 M530 23h102" fill="none" stroke="#4c7191" stroke-width="1.2" opacity=".45"/>
+  <g fill="#43cfec">
+    <circle cx="127" cy="23" r="1.75" opacity=".45"/><circle cx="139" cy="18" r="1.6" opacity=".6"/>
+    <circle cx="150" cy="28" r="1.7" opacity=".65"/><circle cx="161" cy="21" r="2.15"/>
+    <circle cx="173" cy="30" r="1.65" opacity=".72"/><circle cx="184" cy="15" r="2" opacity=".85"/>
+  </g>
+  <path d="M195 23c9 0 10 -7 17 -7s11 17 19 17 9 -24 18 -24 11 28 21 28 10 -25 20 -25 9 20 19 20 8 -15 20 -15 10 6 21 6h16" fill="none" stroke="url(#signal)" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="echo" d="M195 27c9 0 10 -7 17 -7s11 17 19 17 9 -24 18 -24 11 28 21 28 10 -25 20 -25 9 20 19 20 8 -15 20 -15 10 6 21 6h16" pathLength="1" stroke-dasharray="1" fill="none" stroke="#b9a8fa" stroke-width="1.25" stroke-linecap="round"/>
+  <path d="M366 11h147m-147 6h147m-147 6h147m-147 6h147m-147 6h147" stroke="#4c7191" stroke-width=".9" opacity=".52" fill="none"/>
+  <g fill="#f294c7">
+    <ellipse cx="390" cy="32" rx="4.5" ry="2.9" transform="rotate(-15 390 32)"/>
+    <ellipse cx="429" cy="26" rx="4.5" ry="2.9" transform="rotate(-15 429 26)"/>
+    <ellipse cx="468" cy="23" rx="4.5" ry="2.9" transform="rotate(-15 468 23)"/>
+    <ellipse cx="493" cy="17" rx="4.5" ry="2.9" transform="rotate(-15 493 17)"/>
+  </g>
+  <path d="M394 31V16m39 9V10m39 12V7m25 9V3m-25 4 25-4" fill="none" stroke="#f294c7" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
