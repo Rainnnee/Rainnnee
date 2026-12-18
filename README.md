@@ -10,7 +10,7 @@ I study **Statistics & Data Science and Applied Mathematics at UCLA**. I like bu
 
 I also compose, arrange, and mix music. One question I keep coming back to is how to turn a printed score into notes I can actually edit.
 
-[Project notes](https://rainnnee.github.io/rainpiao/#projects) · [Music](https://rainnnee.github.io/rainpiao/#music) · [LinkedIn](https://www.linkedin.com/in/its-rain-piao-yay/)
+[Try the 字生 demo](https://rainnnee.github.io/rainpiao/demos/zisheng/) · [Project notes](https://rainnnee.github.io/rainpiao/#projects) · [Music](https://rainnnee.github.io/rainpiao/#music) · [LinkedIn](https://www.linkedin.com/in/its-rain-piao-yay/)
 
 <p align="center">
   <picture>
@@ -21,7 +21,7 @@ I also compose, arrange, and mix music. One question I keep coming back to is ho
 
 ## 🔭 Selected work
 
-- **[字生 (Zìshēng) · character diffusion](https://github.com/Rainnnee/zisheng)**: Trained a small conditional PyTorch model for Chinese glyph images. The public pilot lets you follow actual denoising states; there’s also a [browser sampler](https://rainnnee.github.io/rainpiao/demos/zisheng/).
+- **[字生 (Zìshēng) · character diffusion](https://github.com/Rainnnee/zisheng)**: Trained a small conditional PyTorch model for Chinese glyph images. The public pilot lets you follow actual denoising states from noise to a glyph, one sample at a time.
 - **[Sleep diaries · NSDC UCLA](https://rainnnee.github.io/rainpiao/projects/nsdc-sleep.html)**: Led our four-person team to first place. On 262 matched future nights, a person’s past ratings reduced forecast error by about 31% versus the pooled average; adding daily habits and timing had a much smaller, uncertain benefit.
 - **[CLIP region detection · BruinML](https://rainnnee.github.io/rainpiao/projects/bruinml.html)**: Ran Monte Carlo experiments across 225 settings to test when frozen CLIP patch scores can reveal small unfamiliar regions and how different aggregation rules affect detection.
 - **PDF-to-MIDI · music notation**: Built an offline prototype for recognizing printed notes and exporting MIDI. I evaluate pitch, placement, and duration separately so a plausible-sounding export doesn’t hide notation errors.
